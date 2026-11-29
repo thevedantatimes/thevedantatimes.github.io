@@ -27,6 +27,7 @@ Of all the festivals in this series, this is the only one founded on a single af
 
 <h3 id="vtt-cel-india">India</h3>
 <ul>
+<li><strong>Ramakrishna Math, Cossipore Udyanbati (Kolkata)</strong> — <strong>Friday 1 January to Sunday 3 January</strong> — the Kalpataru Utsav at the garden house where Sri Ramakrishna blessed his devotees on 1 January 1886, announced in the Math's own invitation for this year. <em>The Math publishes the days of the celebration rather than clock times.</em></li>
 <li><strong>Sri Ramakrishna Math, Chennai</strong> — <strong>Friday 1 January</strong> — Kalpataru Day, from the Math's Festival Calendar. <em>The calendar gives the observance rather than a clock time.</em></li>
 <li><strong>Ramakrishna Mission, Bankura</strong> — <strong>1 January</strong> — Kalpataru Utsav stands in the centre's own list of its annual observances, kept with chanting and readings. <em>A standing observance; the centre publishes no clock time.</em></li>
 </ul>
@@ -54,7 +55,7 @@ Of all the festivals in this series, this is the only one founded on a single af
 <li><strong>Vedanta Society of Western Washington, Seattle</strong> — <strong>1 January</strong> — the society's own page describes its customary Kalpataru Day as a daylong meditation vigil at the ashrama, beginning at <strong>7:00 am</strong> and concluding with vespers and a special talk in the evening. <em>That is the society's standing description of the day it keeps every year; its programme for this January had not been published separately.</em></li>
 </ul>
 
-<p><em>The following centres are not yet listed, because their programmes for Kalpataru Day had not been published (last updated 15 November 2026): Belur Math, whose own programme for the day is still to come, and the Ramakrishna Math at Kashipur — the Cossipore garden house itself; and the Vedanta societies and centres of San Francisco, Chicago, Toronto, London, Durban, Gretz in France, Japan, Buenos Aires and São Paulo.</em></p>
+<p><em>The following centres are not yet listed, because their programmes for Kalpataru Day had not been published (last updated 29 November 2026): Belur Math, whose official List of Celebrations for this year carries no entry for the day and whose own programme for it is still to come; and the Vedanta societies and centres of San Francisco, Chicago, Toronto, London, Durban, Gretz in France, Japan, Buenos Aires and São Paulo.</em></p>
 </div>
 
 <iframe
