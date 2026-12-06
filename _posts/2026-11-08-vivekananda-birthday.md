@@ -16,8 +16,8 @@ No other birthday in this series carries two dates, and none belongs so much to 
 </div>
 
 <nav class="vtt-finder">
-<p><strong>Find a celebration near you — Swami Vivekananda's Birthday:</strong> <a href="#vtt-cel-india">India</a> · <a href="#vtt-cel-australia">Australia</a> · <a href="#vtt-cel-france">France</a> · <a href="#vtt-cel-singapore">Singapore</a> · <a href="#vtt-cel-usa">United States</a></p>
-<p><em>With service times already confirmed in:</em> Sydney · Gretz</p>
+<p><strong>Find a celebration near you — Swami Vivekananda's Birthday:</strong> <a href="#vtt-cel-india">India</a> · <a href="#vtt-cel-australia">Australia</a> · <a href="#vtt-cel-france">France</a> · <a href="#vtt-cel-germany">Germany</a> · <a href="#vtt-cel-singapore">Singapore</a> · <a href="#vtt-cel-usa">United States</a></p>
+<p><em>With service times already confirmed in:</em> Sydney · Gretz · Berlin</p>
 </nav>
 
 ## Swami Vivekananda's Birthday Celebrations Worldwide
@@ -44,6 +44,11 @@ No other birthday in this series carries two dates, and none belongs so much to 
 <li><strong>Centre Védantique Ramakrishna, Gretz</strong> — <strong>Sunday 31 January</strong>, <strong>10:30 am – 12:00 noon</strong> — the Swami Vivekananda Puja, worship dedicated to Swamiji animated by spiritual songs, from the centre's own activities brochure. <em>The centre keeps its public celebration on the Sunday of the birthday week.</em></li>
 </ul>
 
+<h3 id="vtt-cel-germany">Germany</h3>
+<ul>
+<li><strong>Vedanta Gesellschaft, Berlin</strong> — <strong>Sunday 7 February</strong> — the society's public celebration of Swami Vivekananda's birthday at Marienfelder Allee 73: special puja to Swamiji and arati <strong>10:30 am</strong>, flower offering (pushpanjali) <strong>12:00 noon</strong> and prasad distribution <strong>12:15 pm</strong>. <em>From the society's own 2027 pujas page; advance registration is required.</em></li>
+</ul>
+
 <h3 id="vtt-cel-singapore">Singapore</h3>
 <ul>
 <li><strong>Ramakrishna Mission, Singapore</strong> — <strong>Thursday 28 January</strong> — Swami Vivekananda Jayanti, from the Mission's Festival Calendar. <em>The calendar gives the observance rather than a clock time.</em></li>
@@ -56,7 +61,7 @@ No other birthday in this series carries two dates, and none belongs so much to 
 <li><strong>Vedanta Society of New York, New York</strong> — <strong>Thursday 28 January</strong> — Swami Vivekananda's birthday in the society's own Festival Calendar. <em>The calendar notes that only some of its listed celebrations are held at the centre, and refers devotees to the society's monthly bulletin for the services it holds.</em></li>
 </ul>
 
-<p><em>The following centres and societies are not yet listed, because their programmes for Swami Vivekananda's birthday had not been published (last updated 8 November 2026): the Vedanta societies of San Francisco, Seattle, Chicago and Toronto; the Ramakrishna Vedanta Centre at Bourne End, London; the Vedanta Gesellschaft, Berlin (for a January observance); the Ramakrishna Centre of South Africa, Durban; the centres at Buenos Aires, São Paulo and in Japan; the Maths at Bengaluru, Hyderabad and Bankura and the Ramakrishna Mission, Delhi; and the Ramakrishna-Vivekananda Center of New York.</em></p>
+<p><em>The following centres and societies are not yet listed, because their programmes for Swami Vivekananda's birthday had not been published (last updated 6 December 2026): the Vedanta societies of San Francisco, Seattle, Chicago and Toronto; the Ramakrishna Vedanta Centre at Bourne End, London; the Ramakrishna Centre of South Africa, Durban; the centres at Buenos Aires, São Paulo and in Japan; the Maths at Bengaluru, Hyderabad and Bankura and the Ramakrishna Mission, Delhi; and the Ramakrishna-Vivekananda Center of New York.</em></p>
 </div>
 
 <iframe
