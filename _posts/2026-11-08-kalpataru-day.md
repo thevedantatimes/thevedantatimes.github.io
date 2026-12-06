@@ -16,8 +16,8 @@ Of all the festivals in this series, this is the only one founded on a single af
 </div>
 
 <nav class="vtt-finder">
-<p><strong>Find a celebration near you — Kalpataru Day:</strong> <a href="#vtt-cel-india">India</a> · <a href="#vtt-cel-australia">Australia</a> · <a href="#vtt-cel-germany">Germany</a> · <a href="#vtt-cel-singapore">Singapore</a> · <a href="#vtt-cel-usa">United States</a></p>
-<p><em>With service times already confirmed in:</em> Berlin · Sydney</p>
+<p><strong>Find a celebration near you — Kalpataru Day:</strong> <a href="#vtt-cel-india">India</a> · <a href="#vtt-cel-australia">Australia</a> · <a href="#vtt-cel-germany">Germany</a> · <a href="#vtt-cel-france">France</a> · <a href="#vtt-cel-netherlands">Netherlands</a> · <a href="#vtt-cel-singapore">Singapore</a> · <a href="#vtt-cel-usa">United States</a></p>
+<p><em>With service times already confirmed in:</em> Berlin · Sydney · Gretz · Connecticut</p>
 </nav>
 
 ## Kalpataru Day Celebrations Worldwide
@@ -29,6 +29,7 @@ Of all the festivals in this series, this is the only one founded on a single af
 <ul>
 <li><strong>Ramakrishna Math, Cossipore Udyanbati (Kolkata)</strong> — <strong>Friday 1 January to Sunday 3 January</strong> — the Kalpataru Utsav at the garden house where Sri Ramakrishna blessed his devotees on 1 January 1886, announced in the Math's own invitation for this year. <em>The Math publishes the days of the celebration rather than clock times.</em></li>
 <li><strong>Sri Ramakrishna Math, Chennai</strong> — <strong>Friday 1 January</strong> — Kalpataru Day, from the Math's Festival Calendar. <em>The calendar gives the observance rather than a clock time.</em></li>
+<li><strong>Ramakrishna Mission Ashrama, Belagavi</strong> — <strong>Friday 1 January</strong> — Kalpataru Day in the ashrama's own events calendar. <em>The calendar gives the observance rather than a clock time.</em></li>
 <li><strong>Ramakrishna Mission, Bankura</strong> — <strong>1 January</strong> — Kalpataru Utsav stands in the centre's own list of its annual observances, kept with chanting and readings. <em>A standing observance; the centre publishes no clock time.</em></li>
 </ul>
 
@@ -42,6 +43,16 @@ Of all the festivals in this series, this is the only one founded on a single af
 <li><strong>Vedanta Gesellschaft, Berlin</strong> — the society keeps Kalpataru Day together with the Holy Mother's Puja at its year-end retreat: <strong>Thursday 31 December, 10:30 pm</strong> — discourses on the Holy Mother and the significance of Kalpataru Day; <strong>Friday 1 January, 10:45 am</strong> — the Kalpataru Day and Holy Mother Puja, followed by lunch prasad at 12:00 noon. <em>From the society's own retreat programme.</em></li>
 </ul>
 
+<h3 id="vtt-cel-france">France</h3>
+<ul>
+<li><strong>Centre Védantique Ramakrishna, Gretz</strong> — <strong>Friday 1 January</strong> — Kalpataru within the centre's New Year celebration: Puja <strong>10:30 am</strong> and a cultural programme <strong>2:30 pm</strong>. <em>From the centre's own event page.</em></li>
+</ul>
+
+<h3 id="vtt-cel-netherlands">Netherlands</h3>
+<ul>
+<li><strong>Vedanta Society of Holland, Hoogersmilde</strong> — <strong>Friday 1 January</strong> — Kalpataru worship, kept by the society at Hoogersmilde. <em>From the society's own magazine; it publishes the day rather than a clock time.</em></li>
+</ul>
+
 <h3 id="vtt-cel-singapore">Singapore</h3>
 <ul>
 <li><strong>Ramakrishna Mission, Singapore</strong> — <strong>Friday 1 January</strong> — Kalpataru Day, from the Mission's Festival Calendar. <em>The calendar gives the observance rather than a clock time.</em></li>
@@ -52,10 +63,11 @@ Of all the festivals in this series, this is the only one founded on a single af
 <li><strong>Vedanta Society of Southern California, Los Angeles</strong> — <strong>Friday 1 January</strong> — Kalpataru Day, from the society's Calendar of Observances. <em>The calendar publishes no timed programme for the day.</em></li>
 <li><strong>Vedanta Society of New York, New York</strong> — <strong>Friday 1 January</strong> — Kalpataru Day in the society's own Festival Calendar. <em>The calendar notes that only some of its listed celebrations are held at the centre, and refers devotees to the society's monthly bulletin for the services it holds.</em></li>
 <li><strong>Vedanta Society of Greater Houston, Houston</strong> — <strong>Friday 1 January</strong> — the society keeps Kalpataru Day together with the Holy Mother Sri Sarada Devi's Birthday celebrations, from its own published list of confirmed events. <em>No clock time is published.</em></li>
+<li><strong>Vivekananda Vedanta Center, Seymour (Connecticut)</strong> — <strong>Friday 1 January</strong> — Kalpataru Day and Sri Ma's Birthday Utsav: puja <strong>10:30 am–12:30 pm</strong>, pushpanjali <strong>12:30 pm</strong>, prasad <strong>12:45–2:30 pm</strong> and a talk with questions <strong>2:30–3:15 pm</strong>. <em>From the centre's own events page; registration is asked for by 21 December.</em></li>
 <li><strong>Vedanta Society of Western Washington, Seattle</strong> — <strong>1 January</strong> — the society's own page describes its customary Kalpataru Day as a daylong meditation vigil at the ashrama, beginning at <strong>7:00 am</strong> and concluding with vespers and a special talk in the evening. <em>That is the society's standing description of the day it keeps every year; its programme for this January had not been published separately.</em></li>
 </ul>
 
-<p><em>The following centres are not yet listed, because their programmes for Kalpataru Day had not been published (last updated 29 November 2026): Belur Math, whose official List of Celebrations for this year carries no entry for the day and whose own programme for it is still to come; and the Vedanta societies and centres of San Francisco, Chicago, Toronto, London, Durban, Gretz in France, Japan, Buenos Aires and São Paulo.</em></p>
+<p><em>The following centres are not yet listed, because their programmes for Kalpataru Day had not been published (last updated 6 December 2026): Belur Math, whose official List of Celebrations for this year carries no entry for the day and whose own programme for it is still to come; and the Vedanta societies and centres of San Francisco, Chicago, Toronto, London, Durban, Japan, Buenos Aires and São Paulo.</em></p>
 </div>
 
 <iframe
