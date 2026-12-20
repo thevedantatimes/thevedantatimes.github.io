@@ -17,7 +17,7 @@ She was married at five to a priest the world would come to know as Sri Ramakris
 
 <nav class="vtt-finder">
 <p><strong>Find a celebration near you — the Holy Mother's Birthday:</strong> <a href="#vtt-cel-india">India</a> · <a href="#vtt-cel-singapore">Singapore</a> · <a href="#vtt-cel-australia">Australia</a> · <a href="#vtt-cel-germany">Germany</a> · <a href="#vtt-cel-france">France</a> · <a href="#vtt-cel-netherlands">Netherlands</a> · <a href="#vtt-cel-usa">United States</a></p>
-<p><em>With service times already confirmed in:</em> Kolkata (Belur Math) · Jaipur · Sydney · Gretz · Connecticut. <em>Berlin and Houston keep the Holy Mother's Puja together with Kalpataru Day on Friday 1 January.</em></p>
+<p><em>With service times already confirmed in:</em> Kolkata (Belur Math) · Jaipur · Sydney · Gretz · Connecticut. <em>Berlin, Houston and San Francisco keep the Holy Mother's Puja together with Kalpataru Day on Friday 1 January.</em></p>
 </nav>
 
 ## The Holy Mother's Birthday Celebrations Worldwide
@@ -61,11 +61,13 @@ She was married at five to a priest the world would come to know as Sri Ramakris
 <h3 id="vtt-cel-usa">United States</h3>
 <ul>
 <li><strong>Vedanta Society of New York, New York</strong> — <strong>Wednesday 30 December</strong> — Sri Sarada Devi's birthday in the society's own Festival Calendar. <em>The calendar notes that only some of its listed celebrations are held at the centre, and refers devotees to the society's monthly bulletin for the services it holds.</em></li>
-<li><strong>Vedanta Society of Southern California, Hollywood</strong> — <strong>Sunday 27 December</strong> — Sri Sarada Devi Puja, the society's public celebration of the Holy Mother's birthday, from its own Calendar of Observances; the birthday tithi itself falls on <strong>Wednesday 30 December</strong>. <em>No clock time is published in the calendar.</em></li> <li><strong>Vedanta Society of Greater Houston, Houston</strong> — <strong>Friday 1 January</strong> — the society keeps the Holy Mother Sri Sarada Devi's Birthday together with its Kalpataru Day celebrations, from its own published list of confirmed events. <em>No clock time is published.</em></li>
+<li><strong>Vedanta Society of Southern California, Hollywood</strong> — <strong>Sunday 27 December</strong> — Sri Sarada Devi Puja, the society's public celebration of the Holy Mother's birthday, from its own Calendar of Observances; the birthday tithi itself falls on <strong>Wednesday 30 December</strong>. <em>No clock time is published in the calendar.</em></li> <li><strong>Vivekananda Vedanta Society of Chicago, Homer Glen</strong> — <strong>Sunday 27 December</strong> — Sri Sri Sarada Devi Puja, the society's public celebration of the Holy Mother's birthday. <em>From the society's own homepage, which announces the day and asks for an RSVP; it publishes no time for the puja.</em></li>
+<li><strong>Vedanta Society of Greater Houston, Houston</strong> — <strong>Friday 1 January</strong> — the society keeps the Holy Mother Sri Sarada Devi's Birthday together with its Kalpataru Day celebrations, from its own published list of confirmed events. <em>No clock time is published.</em></li>
+<li><strong>Vedanta Society of Northern California, San Francisco</strong> — <strong>Friday 1 January</strong> — the society keeps the Holy Mother's birthday together with New Year's Day and Kalpataru Day: the Holy Mother's Puja and Homa at <strong>10:00 am</strong> in the New Temple Auditorium, with devotional singing, readings, flower offerings and a prasad luncheon. <em>From the society's own events page.</em></li>
 <li><strong>Vivekananda Vedanta Center, Seymour (Connecticut)</strong> — <strong>Wednesday 30 December, 6:30–9:00 pm</strong> — Sri Sarada Ma Birthday Tithi Celebration: flowers and the 108 names of Sarada Ma at <strong>6:30 pm</strong>, offerings and special arati at <strong>7:00 pm</strong>. <em>From the centre's own events page.</em></li>
 </ul>
 
-<p><em>The following centres are not yet listed, because their programmes for the Holy Mother's birthday had not been published (last updated 6 December 2026): Sri Sarada Math in Dakshineswar and the Matri Mandir at Jayrambati, which has no official page of its own; the Ramakrishna Maths in Bengaluru and Hyderabad, the Ramakrishna Mission in Delhi and its Institute of Culture at Golpark; and the Vedanta societies and centres of San Francisco, Seattle, Chicago, Boston, Toronto, London and Durban.</em></p>
+<p><em>The following centres are not yet listed, because their programmes for the Holy Mother's birthday had not been published (last updated 20 December 2026): Sri Sarada Math in Dakshineswar and the Matri Mandir at Jayrambati, which has no official page of its own; the Ramakrishna Maths in Bengaluru and Hyderabad, the Ramakrishna Mission in Delhi and its Institute of Culture at Golpark; and the Vedanta societies and centres of Seattle, Boston, Toronto, London and Durban.</em></p>
 </div>
 
 <iframe
