@@ -17,7 +17,7 @@ Of all the festivals in this series, this is the only one founded on a single af
 
 <nav class="vtt-finder">
 <p><strong>Find a celebration near you — Kalpataru Day:</strong> <a href="#vtt-cel-india">India</a> · <a href="#vtt-cel-australia">Australia</a> · <a href="#vtt-cel-germany">Germany</a> · <a href="#vtt-cel-france">France</a> · <a href="#vtt-cel-netherlands">Netherlands</a> · <a href="#vtt-cel-singapore">Singapore</a> · <a href="#vtt-cel-usa">United States</a></p>
-<p><em>With service times already confirmed in:</em> Berlin · Sydney · Gretz · Connecticut</p>
+<p><em>With service times already confirmed in:</em> Berlin · Sydney · Gretz · Connecticut · San Francisco</p>
 </nav>
 
 ## Kalpataru Day Celebrations Worldwide
@@ -60,6 +60,7 @@ Of all the festivals in this series, this is the only one founded on a single af
 
 <h3 id="vtt-cel-usa">United States</h3>
 <ul>
+<li><strong>Vedanta Society of Northern California, San Francisco</strong> — <strong>Friday 1 January, 10:00 am</strong> — New Year's Day and Kalpataru Day kept together with Sri Sarada Devi's birthday: the Holy Mother's Puja and Homa in the New Temple Auditorium, with worship, a fire ceremony, devotional singing, readings, flower offerings and a prasad luncheon. <em>From the society's own events page.</em></li>
 <li><strong>Vedanta Society of Southern California, Los Angeles</strong> — <strong>Friday 1 January</strong> — Kalpataru Day, from the society's Calendar of Observances. <em>The calendar publishes no timed programme for the day.</em></li>
 <li><strong>Vedanta Society of New York, New York</strong> — <strong>Friday 1 January</strong> — Kalpataru Day in the society's own Festival Calendar. <em>The calendar notes that only some of its listed celebrations are held at the centre, and refers devotees to the society's monthly bulletin for the services it holds.</em></li>
 <li><strong>Vedanta Society of Greater Houston, Houston</strong> — <strong>Friday 1 January</strong> — the society keeps Kalpataru Day together with the Holy Mother Sri Sarada Devi's Birthday celebrations, from its own published list of confirmed events. <em>No clock time is published.</em></li>
@@ -67,7 +68,7 @@ Of all the festivals in this series, this is the only one founded on a single af
 <li><strong>Vedanta Society of Western Washington, Seattle</strong> — <strong>1 January</strong> — the society's own page describes its customary Kalpataru Day as a daylong meditation vigil at the ashrama, beginning at <strong>7:00 am</strong> and concluding with vespers and a special talk in the evening. <em>That is the society's standing description of the day it keeps every year; its programme for this January had not been published separately.</em></li>
 </ul>
 
-<p><em>The following centres are not yet listed, because their programmes for Kalpataru Day had not been published (last updated 6 December 2026): Belur Math, whose official List of Celebrations for this year carries no entry for the day and whose own programme for it is still to come; and the Vedanta societies and centres of San Francisco, Chicago, Toronto, London, Durban, Japan, Buenos Aires and São Paulo.</em></p>
+<p><em>The following centres are not yet listed, because their programmes for Kalpataru Day had not been published (last updated 20 December 2026): Belur Math, whose official List of Celebrations for this year carries no entry for the day and whose own programme for it is still to come; and the Vedanta societies and centres of Chicago, Toronto, London, Durban, Japan, Buenos Aires and São Paulo.</em></p>
 </div>
 
 <iframe
