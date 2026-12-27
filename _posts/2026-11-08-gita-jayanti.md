@@ -16,59 +16,16 @@ On a battlefield, in the last minutes before a war, a charioteer stopped the cha
 </div>
 
 <nav class="vtt-finder">
-<p><strong>Find a celebration near you — Gita Jayanti:</strong> <a href="#vtt-cel-india">India</a> · <a href="#vtt-cel-uk">United Kingdom</a> · <a href="#vtt-cel-australia">Australia</a> · <a href="#vtt-cel-sweden">Sweden</a> · <a href="#vtt-cel-singapore">Singapore</a> · <a href="#vtt-cel-usa">United States</a></p>
-<p><em>With service times already confirmed in:</em> Watford · Brisbane · Stockholm · Ahmedabad · Apex · Naperville · Houston</p>
+<p><strong>Find a celebration near you — Gita Jayanti:</strong> programmes for the next Gita Jayanti have not yet been published by the temples and centres named below; each listing will appear here as its own institution publishes it.</p>
+<p><em>With service times already confirmed in:</em> no centre has yet published a timed programme for the next observance.</p>
 </nav>
 
 ## Gita Jayanti Celebrations Worldwide
 
 <div class="vtt-celebrations" data-festival="gita-jayanti">
-<p><em>Every listing below is taken from the institution's own published programme. Times are local to the venue. Where an institution keeps the day but has not yet published its time, the listing says so rather than guessing.</em></p>
-
-<h3 id="vtt-cel-india">India</h3>
-<ul>
-<li><strong>International Gita Mahotsav, Kurukshetra</strong> — the festival of the day at the place where the Gita was spoken, held around Brahma Sarovar, this year from <strong>5 to 25 December</strong>. On <strong>Sunday 20 December</strong> itself: the Global Gita Chanting, <strong>10:00 am–12:30 pm</strong> at Keshav Park, where some 27,000 students take up the verses together, and the Gita Shobha Yatra, setting out at <strong>3:00 pm</strong> from Jairam Ashram. <em>From the Mahotsav's own published schedule.</em></li>
-<li><strong>ISKCON Bangalore, Bengaluru</strong> — <strong>Sunday 20 December</strong> — Gita Jayanti kept with Vaikuntha Ekadashi at the Sri Radha Krishna Temple, Hare Krishna Hill, Rajajinagar, and at Vaikuntha Hill, Vasanthapura. <em>The temple publishes no programme times for the day.</em></li>
-<li><strong>ISKCON Bhopal, Bhopal</strong> — <strong>Sunday 20 December</strong> — Gita Jayanti and Mokshada Ekadashi at the Sri Gaura Radha Vallabha Temple, Patel Nagar: recitation of all 700 verses of the Bhagavad Gita, Maha Gita Yajna, and distribution of Srila Prabhupada's Bhagavad Gita As It Is. <em>From the temple's own festivals page; no time is published.</em></li>
-<li><strong>ISKCON Vrindavan, Vrindavan</strong> — <strong>Sunday 20 December</strong> — Gita Jayanti at the Sri Sri Krishna Balaram Mandir: recitation of all 700 verses of the Bhagavad-gita, a Gita Havan fire yajna, Gita-themed kirtans and lectures, distribution of Gita copies and special prasadam. <em>From the temple's own festival page; the page publishes no programme times for the day.</em></li>
-<li><strong>ISKCON Delhi, New Delhi</strong> — <strong>Sunday 20 December</strong> — the Advent of Srimad Bhagavad-gita at the Sri Sri Radha Parthasarathi Mandir, Hare Krishna Hill, East of Kailash, kept with special prayers, kirtans, abhishek and prasadam distribution. <em>From the temple's own event page; it publishes the day and the observances, but no clock times.</em></li>
-<li><strong>Hare Krishna Mandir, Bhadaj, Ahmedabad</strong> — <strong>Sunday 20 December</strong> — darshan opens <strong>2:15 pm</strong>; Gita Parayana, the recitation of all 700 verses, <strong>2:30 pm</strong>, with a Krishna-Parthasarathy exhibition in the main hall; Sandhya Aarti <strong>6:30 pm</strong>; Bhagavad Gita class <strong>7:00 pm</strong>; Shayan Aarti <strong>8:00 pm</strong>; Ekanta Seva <strong>8:30 pm</strong>. <em>From the mandir's own festival page.</em></li> <li><strong>Tirumala Tirupati Devasthanams, Tirumala</strong> — <strong>20–29 December</strong> — the ten days of Vaikunta Dwara Darshan, when the same Ekadashi is kept at Tirumala as Vaikuntha Ekadashi and the Vaikuntha Dwaram is opened. <em>From the Devasthanams' own announcements; darshan is by its token arrangements, and no clock times are published.</em></li>
-<li><strong>Ramakrishna Math, Belur Math (Kolkata)</strong> — <strong>Sunday 20 December</strong> — Ekadashi, kept at the Math with Rama-Nama Sankirtanam, from the Math's official List of Celebrations. <em>The Math publishes no clock time for the day.</em></li>
-<li><strong>Sri Ramakrishna Math, Chennai</strong> — <strong>Sunday 20 December</strong> — Ekadashi and Vaikuntha Ekadashi, with Sri Ramnam Sankirtan after the evening Arati, from the Math's Festival Calendar. <em>The calendar gives the observance rather than a clock time.</em></li>
-</ul>
-
-<h3 id="vtt-cel-uk">United Kingdom</h3>
-<ul>
-<li><strong>Bhaktivedanta Manor, Watford</strong> — <strong>Saturday 26 December</strong> — the temple keeps its Gita Jayanti Maha Yajna on this date: the full recitation of all seven hundred verses with explanation and a fire yajna, doors <strong>8:00 am</strong>, recitation from <strong>8:30 am</strong>, concluding with lunch at <strong>2:00 pm</strong>. <em>Participation is by sponsoring copies of the Gita, as the temple's own event page sets out.</em></li>
-<li><strong>ISKCON South London, London</strong> — <strong>Sunday 20 December</strong> — Gita Jayanti: recitation of the entire Bhagavad Gita in the presence of a havan, the fire sacrifice. <em>The temple publishes no time for the recitation.</em></li>
-</ul>
-
-<h3 id="vtt-cel-australia">Australia</h3>
-<ul>
-<li><strong>Chinmaya Mission, Chinmaya Sannidhi, Castle Hill (Sydney)</strong> — <strong>Sunday 20 December</strong> — Bhagavad Gita Jayanti and Tapovan Jayanti: pooja for the Gita, then the chanting of all eighteen chapters, concluding with maha prasad. <em>The centre keeps this celebration every year; its time for this year had not been published.</em></li>
-<li><strong>Chinmaya Mission, Chinmaya Bhuvanam, Ellen Grove (Brisbane)</strong> — <strong>Sunday 20 December, 2:00–7:30 pm</strong> — Bhagavad Geeta Jayanti and Tapovan Jayanti: the chanting of all eighteen chapters from 2:10 pm, pooja for the Gita and Swami Tapovan Maharaj at 6:00 pm, maha arati at 7:00 pm, concluding with maha prasad. <em>From the Mission's own event listing; admission is free, with registration asked for the prasad.</em></li>
-</ul>
-
-<h3 id="vtt-cel-sweden">Sweden</h3>
-<ul>
-<li><strong>ISKCON Stockholm, Stockholm</strong> — <strong>Sunday 20 December</strong> — the Advent of the Bhagavad-gita, with the temple programme from <strong>7:45 am</strong>. <em>From the temple's official events page.</em></li>
-</ul>
-
-<h3 id="vtt-cel-singapore">Singapore</h3>
-<ul>
-<li><strong>Gita Jayanti Singapore, Singapore</strong> — <strong>Sunday 20 December</strong> — the Sampoorna Gita Parayan, the complete recitation of the Gita, open to all devotees. <em>The organisation announces the full details nearer the day.</em></li>
-<li><strong>Ramakrishna Mission, Singapore</strong> — <strong>Sunday 20 December</strong> — Ekadashi, with special Ramanama Sankirtanam after the evening prayer, from the Mission's Festival Calendar. <em>The calendar gives no clock time.</em></li>
-</ul>
-
-<h3 id="vtt-cel-usa">United States</h3>
-<ul>
-<li><strong>Vedanta Society of New York, New York</strong> — the society's Bhagavad Gita class with Swami Sarvapriyananda, held every <strong>Friday at 7:30 pm</strong>, runs through the festival week (Friday 18 December). <em>This is the society's standing class, listed here because it is the Gita study the week itself offers; the society had published no separate Jayanti service.</em></li>
-<li><strong>Radha Krishna Temple of North Carolina, Apex</strong> — two days with the Gita at 23 Radhika Way: <strong>Saturday 19 December, noon–6:30 pm</strong> — Pothi Yatra and pooja at <strong>12 noon</strong>, Bhagavad Gita Parayan at <strong>12:30 pm</strong>, a &quot;From Stress to Strength&quot; workshop at <strong>4:30 pm</strong> and a Gita speech contest at <strong>5:45 pm</strong>; <strong>Sunday 20 December, 10:30 am–5:00 pm</strong> — special satsang at <strong>10:30 am</strong> and a reading of the Gita in translation at <strong>1:00 pm</strong>. <em>From the temple's own Gita Jayanti page.</em></li>
-<li><strong>ISKCON Naperville, Naperville</strong> — <strong>Saturday 19 December, 4:00–6:30 pm</strong> — Gita Spark Fest, a Bhagavad-gita festival for children at the Sri Sri Radha Shyamasundara Temple, with games, debates, speeches, verse recitation and calligraphy (registration by 13 December). <em>From the temple's own homepage; the temple had published no separate programme for Sunday 20 December itself.</em></li>
-<li><strong>ISKCON of Houston, Houston</strong> — <strong>Sunday 20 December</strong> — Gita Jayanti and Mokshada Ekadashi, supported by the Consulate General of India in Houston: Gita Parayana of all the Sanskrit verses at <strong>9:00 am</strong>, aarti and kirtan at <strong>12:00 noon</strong>, Gita Parayana with translations at <strong>2:00 pm</strong>, aarti at <strong>5:30 pm</strong>, a class at <strong>6:00 pm</strong>, a yajna in Gauranga Hall at <strong>7:10 pm</strong> and prasadam at <strong>7:30 pm</strong>. <em>From the temple's own events page.</em></li>
-</ul>
-
-<p><em>The following centres and temples are not yet listed, because their Gita Jayanti programmes had not been published (last updated 20 December 2026): ISKCON Juhu in Mumbai and ISKCON Mayapur; ISKCON Gurugram, ISKCON Navi Mumbai and ISKCON Pune, whose calendars name the day while their programmes are still to come; Sri Ranganathaswamy Temple in Srirangam, whose Vaikuntha Ekadashi season had not been published on an official page; and the BAPS Swaminarayan temples.</em></p>
+<p><em>Every listing on this page is taken from the institution's own published programme. Times are local to the venue. Where an institution keeps the day but has not yet published its time, the listing will say so rather than guessing.</em></p>
+<p><em>Gita Jayanti 2026 has now been kept, on Sunday 20 December, and this page looks ahead to the next observance. The temples and centres below kept the day in 2026 or are expected to keep it at the next observance; none has yet published its programme for that day, and each will be listed here, with its own date and times, as soon as it does (last updated 27 December 2026).</em></p>
+<p><em>In India, the awaited programmes include those of the International Gita Mahotsav at Kurukshetra, where the day is kept at the place of the dialogue itself with the chanting of the whole Gita; ISKCON Bangalore in Bengaluru, ISKCON Bhopal, ISKCON Vrindavan and ISKCON Delhi; the Hare Krishna Mandir at Bhadaj in Ahmedabad; Tirumala Tirupati Devasthanams at Tirumala; Ramakrishna Math at Belur Math in Kolkata and Sri Ramakrishna Math in Chennai; ISKCON Juhu in Mumbai and ISKCON Mayapur; ISKCON Gurugram, ISKCON Navi Mumbai and ISKCON Pune; Sri Ranganathaswamy Temple in Srirangam; and the BAPS Swaminarayan temples. Beyond India, they include Bhaktivedanta Manor at Watford and ISKCON South London in the United Kingdom; the Chinmaya Mission at Castle Hill in Sydney and at Ellen Grove in Brisbane, Australia; ISKCON Stockholm in Sweden; Gita Jayanti Singapore and the Ramakrishna Mission in Singapore; and, in the United States, the Vedanta Society of New York, the Radha Krishna Temple of North Carolina at Apex, ISKCON Naperville and ISKCON of Houston. At most of these the day is kept as it has been kept for centuries: the seven hundred verses read through, in Sanskrit or in translation, with aarti, kirtan and prasadam, and the fast of Mokshada Ekadashi kept alongside the recitation.</em></p>
 </div>
 
 <iframe
